@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a79479"/><stop offset="1" stop-color="#2e2419"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<ellipse cx="400" cy="290" rx="210" ry="190" fill="#e9dfcc" opacity="0.9"/>
+<ellipse cx="400" cy="280" rx="172" ry="155" fill="#a79479" opacity="0.7"/>
+<circle cx="382" cy="297" r="8" fill="#3a2c20" opacity="0.35"/><circle cx="437" cy="362" r="6" fill="#3a2c20" opacity="0.35"/><circle cx="342" cy="239" r="9" fill="#3a2c20" opacity="0.35"/><circle cx="473" cy="225" r="13" fill="#3a2c20" opacity="0.35"/><circle cx="360" cy="229" r="11" fill="#3a2c20" opacity="0.35"/><circle cx="426" cy="280" r="10" fill="#3a2c20" opacity="0.35"/><circle cx="385" cy="222" r="12" fill="#3a2c20" opacity="0.35"/><circle cx="476" cy="273" r="9" fill="#3a2c20" opacity="0.35"/><circle cx="438" cy="347" r="9" fill="#3a2c20" opacity="0.35"/>
+<rect y="520" width="800" height="80" fill="#17120F" opacity="0.8"/>
+<text x="400" y="570" text-anchor="middle" font-family="Georgia, serif" font-size="32" fill="#C99A45">Chicken Malai Boti</text>
+</svg>

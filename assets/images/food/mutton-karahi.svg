@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e4a36"/><stop offset="1" stop-color="#231913"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<ellipse cx="400" cy="290" rx="210" ry="190" fill="#e9dfcc" opacity="0.9"/>
+<ellipse cx="400" cy="280" rx="172" ry="155" fill="#6e4a36" opacity="0.7"/>
+<circle cx="298" cy="304" r="13" fill="#3a2c20" opacity="0.35"/><circle cx="383" cy="313" r="8" fill="#3a2c20" opacity="0.35"/><circle cx="377" cy="264" r="11" fill="#3a2c20" opacity="0.35"/><circle cx="325" cy="242" r="8" fill="#3a2c20" opacity="0.35"/><circle cx="290" cy="297" r="8" fill="#3a2c20" opacity="0.35"/><circle cx="442" cy="175" r="10" fill="#3a2c20" opacity="0.35"/><circle cx="315" cy="263" r="6" fill="#3a2c20" opacity="0.35"/><circle cx="349" cy="284" r="11" fill="#3a2c20" opacity="0.35"/><circle cx="449" cy="364" r="12" fill="#3a2c20" opacity="0.35"/>
+<rect y="520" width="800" height="80" fill="#17120F" opacity="0.8"/>
+<text x="400" y="570" text-anchor="middle" font-family="Georgia, serif" font-size="32" fill="#C99A45">Mutton Karahi (Half)</text>
+</svg>

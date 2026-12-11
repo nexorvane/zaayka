@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8a57e"/><stop offset="1" stop-color="#3a2f20"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<ellipse cx="400" cy="290" rx="210" ry="190" fill="#e9dfcc" opacity="0.9"/>
+<ellipse cx="400" cy="280" rx="172" ry="155" fill="#b8a57e" opacity="0.7"/>
+<circle cx="365" cy="217" r="11" fill="#3a2c20" opacity="0.35"/><circle cx="379" cy="163" r="12" fill="#3a2c20" opacity="0.35"/><circle cx="450" cy="238" r="11" fill="#3a2c20" opacity="0.35"/><circle cx="361" cy="298" r="9" fill="#3a2c20" opacity="0.35"/><circle cx="453" cy="245" r="12" fill="#3a2c20" opacity="0.35"/><circle cx="404" cy="269" r="9" fill="#3a2c20" opacity="0.35"/><circle cx="417" cy="208" r="6" fill="#3a2c20" opacity="0.35"/><circle cx="344" cy="295" r="10" fill="#3a2c20" opacity="0.35"/><circle cx="456" cy="190" r="8" fill="#3a2c20" opacity="0.35"/>
+<rect y="520" width="800" height="80" fill="#17120F" opacity="0.8"/>
+<text x="400" y="570" text-anchor="middle" font-family="Georgia, serif" font-size="32" fill="#C99A45">Plain Pulao</text>
+</svg>

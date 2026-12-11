@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8f6a"/><stop offset="1" stop-color="#2a3024"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<ellipse cx="400" cy="290" rx="210" ry="190" fill="#e9dfcc" opacity="0.9"/>
+<ellipse cx="400" cy="280" rx="172" ry="155" fill="#7d8f6a" opacity="0.7"/>
+<circle cx="374" cy="307" r="12" fill="#3a2c20" opacity="0.35"/><circle cx="470" cy="300" r="13" fill="#3a2c20" opacity="0.35"/><circle cx="422" cy="281" r="12" fill="#3a2c20" opacity="0.35"/><circle cx="335" cy="331" r="7" fill="#3a2c20" opacity="0.35"/><circle cx="389" cy="179" r="9" fill="#3a2c20" opacity="0.35"/><circle cx="402" cy="278" r="13" fill="#3a2c20" opacity="0.35"/><circle cx="415" cy="354" r="11" fill="#3a2c20" opacity="0.35"/><circle cx="369" cy="274" r="10" fill="#3a2c20" opacity="0.35"/><circle cx="351" cy="194" r="10" fill="#3a2c20" opacity="0.35"/>
+<rect y="520" width="800" height="80" fill="#17120F" opacity="0.8"/>
+<text x="400" y="570" text-anchor="middle" font-family="Georgia, serif" font-size="32" fill="#C99A45">Mint Lemonade</text>
+</svg>
